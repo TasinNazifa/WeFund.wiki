@@ -1,4 +1,4 @@
-The donation page presents a form that needs to be filled up. The features include:
+The donation page presents a form that needs to be filled up. It can be accessed through – Donate button (Navigation bar), Make a Donation button (Admin Dashboard), Donate Now button (Homepage and Category page campaign cards). The features include:
 
 **1. Category- Disaster, Animal, Education and Medical**
 
