@@ -26,7 +26,7 @@ Shows all categories of ongoing campaigns.
 
 
 ## 3. Category wise Campaigns
-Ongoing campaigns are also presented when a specific category is chosen.
+Ongoing and previous campaigns are also presented when a specific category is chosen.
 
 **For Disaster:**
 
