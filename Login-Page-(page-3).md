@@ -12,7 +12,20 @@ When a user logs in to the portal, the following is displayed:
 
 ## 2. Admin Login
 
-When an admin logs in, the following is displayed:
+When an admin logs in, Admin Dashboard is shown. Admin dashboard contains the following:
+
+**1.Databases​**
+
+**2.Logout option​**
+
+**3.Edit option​**
+
+**4.Delete option​**
+
+Frontend: admin.html​
+Backend: admin.php, delete.php, edit.php, logout.php, update.php
+
+The following pictures demonstrate how Admin dashboard is shown:
 
 **For Campaigns:**
 <img width="2835" height="1190" alt="image" src="https://github.com/user-attachments/assets/c1fc2c53-62fa-41dc-8e04-f646bb133505" />
@@ -24,5 +37,3 @@ When an admin logs in, the following is displayed:
 
 **For Users:**
 <img width="1930" height="790" alt="image" src="https://github.com/user-attachments/assets/acfa2f7b-eb9f-4345-97cd-751056476e04" />
-
-Admins can delete or edit any campaign, donation or user.
