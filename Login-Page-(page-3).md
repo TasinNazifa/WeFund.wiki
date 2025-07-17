@@ -25,3 +25,4 @@ When an admin logs in, the following is displayed:
 **For Users:**
 <img width="1930" height="790" alt="image" src="https://github.com/user-attachments/assets/acfa2f7b-eb9f-4345-97cd-751056476e04" />
 
+Admins can delete or edit any campaign, donation or user.
